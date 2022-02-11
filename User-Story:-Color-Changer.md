@@ -17,3 +17,4 @@ Hint:
 * choose a tool of choice to visualize such a scenario
 * think about the information which is send
 * keep a note for the security of such a communication
+* there is no need to write code
