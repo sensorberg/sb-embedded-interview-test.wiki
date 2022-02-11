@@ -6,7 +6,7 @@ I want to change the LED RGB color of the device via App
 so that it light up in the color the User wants
 
 ### **Acceptance Criteria**:
-A visualization for this scenario incl. some description and comments 
+We have defined a visual representation of this interaction for this scenario/flow.
 
 
 **Given:**
@@ -17,4 +17,5 @@ Hint:
 * choose a tool of choice to visualize such a scenario
 * think about the information which is send
 * keep a note for the security of such a communication
+* Add some description and comments for the scenario
 * there is no need to write code
