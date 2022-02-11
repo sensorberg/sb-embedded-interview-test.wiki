@@ -6,8 +6,9 @@ so that it light up in the color I want
 Given:
 * there is a server infrastructure already and the App does not need to communicate directly to the device
 
-Acceptance Criteria:
+**Acceptance Criteria**:
 A visualization for this scenario incl. some description and comments 
+
 
 Hint:
 * choose a tool of choice to visualize such a scenario
