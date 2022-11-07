@@ -10,7 +10,7 @@ We have defined a "visual representation" (see hints) of this interaction for th
 It should answer the following questions:
 
 1. How is the flow of communication happening, who talks to whom?
-2. What information should be send?
+2. What information should be sent?
 
 
 **Given:**
@@ -19,7 +19,7 @@ It should answer the following questions:
 
 Hint:
 * choose a tool of choice to visualize such a scenario (e.g. a FlowChart)
-* think about the information which is send
+* think about the information which is sent
 * keep a note for the security of such a communication
 * Add some description and comments for the scenario
 * there is no need to write code
